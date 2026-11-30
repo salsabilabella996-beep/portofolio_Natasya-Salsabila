@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portofolio Natasya Salsabila</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff8f5;
+            color: #49383e;
+        }
+
+        /* NAVBAR */
+        nav {
+            background-color: #f5b9cb;
+            padding: 20px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav h2 {
+            color: #7d3451;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #49383e;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #c34e7a;
+        }
+
+        /* HOME */
+        .home {
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            padding: 50px 10%;
+            gap: 40px;
+        }
+
+        .home-text h1 {
+            font-size: 42px;
+            color: #583b46;
+        }
+
+        .home-text h2 {
+            color: #c34e7a;
+            margin: 15px 0;
+        }
+
+        .home-text p {
+            margin: 15px 0;
+            color: #806c73;
+        }
+
+        .home-text a {
+            display: inline-block;
+            background-color: #e98eae;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 20px;
+            text-decoration: none;
+            margin-top: 10px;
+        }
+
+        .home img {
+            width: 260px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 20px;
+            border: 5px solid #f5b9cb;
+        }
+
+        /* SECTION */
+        section {
+            padding: 65px 10%;
+        }
+
+        .judul {
+            text-align: center;
+            color: #c34e7a;
+            font-size: 30px;
+            margin-bottom: 30px;
+        }
+
+        .box {
+            background-color: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 3px 12px #eecbd5;
+            margin-bottom: 20px;
+        }
+
+        /* SKILLS */
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .skill-card {
+            background-color: #fce2e9;
+            padding: 25px;
+            border-radius: 15px;
+            flex: 1;
+            min-width: 180px;
+            text-align: center;
+        }
+
+        .skill-card h3 {
+            color: #a7446b;
+            margin-bottom: 10px;
+        }
+
+        /* TABLE */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid #e6b3c4;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f5b9cb;
+        }
+
+        /* FORM */
+        input, textarea, select {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #e5b3c4;
+            border-radius: 8px;
+        }
+
+        button {
+            background-color: #e98eae;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        footer {
+            background-color: #f5b9cb;
+            text-align: center;
+            padding: 25px;
+            color: #583b46;
+        }
+
+        @media (max-width: 700px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 5px;
+            }
+
+            .home {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+
+            .home-text h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGASI WEBSITE -->
+    <nav>
+        <h2>Nata.</h2>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#project">Project</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- HALAMAN UTAMA -->
+    <section class="home" id="home">
+
+        <div class="home-text">
+
+            <h1>Hi, I'm Natasya!</h1>
+
+            <h2>Student of TJKT</h2>
+
+            <p>
+                Welcome to my personal website.
+                I'm a student who loves learning
+                about technology and creativity.
+            </p>
+
+            <a href="#about">View My Profile →</a>
+
+        </div>
+
+        <!-- GAMBAR PROFIL -->
+        <img src="gambar.jpg" alt="Foto Natasya Salsabila">
+
+    </section>
+
+    <!-- ABOUT ME -->
+    <section id="about">
+
+        <h2 class="judul">About Me</h2>
+
+        <div class="box">
+
+            <h3>Hai Aku Nata</h3>
+
+            <p>
+                Halo! Nama saya
+                <b>Natasya Salsabila</b>.
+                Saya merupakan siswi kelas
+                <strong>XI TJKT 1</strong>
+                di SMK Negeri 8 Semarang.
+            </p>
+
+            <br>
+
+            <p>
+                Saya memiliki ketertarikan dalam
+                <i>technology</i>, desain digital,
+                dan jaringan komputer.
+                Saya senang mencoba hal baru
+                serta mengembangkan kemampuan diri.
+            </p>
+
+            <br>
+
+            <p>
+                <mark>My dream is to become a successful person.</mark>
+            </p>
+
+            <p>
+                Saya percaya bahwa belajar dan
+                berusaha merupakan bagian penting
+                untuk meraih cita-cita.
+            </p>
+
+            <h3>My Personal Data</h3>
+
+            <!-- TABEL IDENTITAS -->
+            <table>
+
+                <tr>
+                    <th>Membuat Web Pribadi</th>
+                    <th>Aku siswa jurusan TJKT dan ini Tugas Akhirku</th>
+                </tr>
+
+                <tr>
+                    <td>Nama</td>
+                    <td>Natasya Salsabila</td>
+                </tr>
+
+                <tr>
+                    <td>Kelas</td>
+                    <td>XI TJKT 1</td>
+                </tr>
+
+                <tr>
+                    <td>Sekolah</td>
+                    <td>SMK Negeri 8 Semarang</td>
+                </tr>
+
+                <tr>
+                    <td>Jurusan</td>
+                    <td>TJKT</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+
+        <h2 class="judul">My Skills</h2>
+
+        <div class="skills">
+
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>Belajar membuat website.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Networking</h3>
+                <p>Mempelajari jaringan komputer.</p>
+              </div>
+            
+
+        </div>
+
+        <div class="box">
+
+            <h3>My Hobbies</h3>
+
+            <!-- LIST -->
+            <ul>
+                <li>Mendengarkan musik</li>
+                <li>Menonton film</li>
+                <li>Mendengarkan musik</li>
+            </ul>
+
+            <br>
+
+            <h3>My Goals</h3>
+
+            <ol>
+                <li>Meningkatkan kemampuan diri.</li>
+                <li>Memperdalam ilmu teknologi.</li>
+                <li>Meraih cita-cita.</li>
+            </ol>
+
+        </div>
+
+        <div class="box">
+
+            <h3>My Learning Resource</h3>
+
+            <p>
+                Saya belajar video edit melalui
+                <a href=" "
+                target="_blank">
+                </a>.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- PROJECT -->
+    <section id="project">
+
+        <h2 class="judul">My Project</h2>
+
+        <div class="box">
+
+            <h3>My School Project</h3>
+
+            <p>
+                Berikut adalah karya edit videoku yang ingin saya tampilkan
+            </p>
+
+            <ul>
+                <li>Simulasi perakitan komputer.</li>
+            </ul>
+
+            <br>
+
+            <!-- VIDEO -->
+            <h3><video src="WhatsApp Video 2026-11-29 at 7.57.21 PM.mp4" class="mp4"></video></h3>
+
+            <video width="100%" controls>
+                <source src="video.mp4">
+                Browser tidak mendukung video.
+            </video>
+
+            <br><br>
+
+            <!-- AUDIO -->
+            <h3>My Audio</h3>
+
+            <audio controls>
+                <source src="WhatsApp Audio 2026-11-30 at 6.29.27 PM.mpeg" type="audio/mpeg">
+                Browser tidak mendukung audio.
+            </audio>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+
+        <h2 class="judul">Contact Me</h2>
+
+        <div class="box">
+
+            <p>
+                Terima kasih sudah mengunjungi
+                website portfolio saya.
+                Silakan tinggalkan pesan melalui
+                formulir berikut.
+            </p>
+
+            <!-- FORMULIR -->
+            <form action="#" method="post">
+
+                <input type="text"
+                name="name"
+                placeholder="Natasya Salsabila">
+
+                <input type="email"
+                name="email"
+                placeholder="salsabilabella996@gmail.com">
+
+                <select name="jenis_kelamin">
+                    <option value="" disabled selected>Gender</option>
+                    <option value="laki-laki">lali-laki</option>
+                    <option value="perempuan">perempuan</option>
+
+                <textarea name="pesan"
+                rows="5"
+                placeholder="Your Message"></textarea>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            &copy; 2026 Natasya Salsabila.
+            All Rights Reserved.
+        </p>
+
+        <p>Made with love ♡</p>
+
+    </footer>
+
+</body>
+</html>
